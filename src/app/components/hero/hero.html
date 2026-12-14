@@ -1,0 +1,32 @@
+<section class="hero text-light d-flex align-items-center" id="home">
+  <div class="container py-5">
+    <div class="row align-items-center gy-5">
+      <div class="col-lg-7 text-center text-lg-start">
+        <span class="badge text-bg-success mb-3">Since 1998</span>
+        <h1 class="display-3 fw-bold">Train hard. Play together. Grow stronger.</h1>
+        <p class="lead mt-3 mb-4">
+          Northside Sports Club offers more than 20 weekly classes for all ages and levels,
+          with qualified coaches and modern facilities.
+        </p>
+        <div class="d-grid d-sm-flex gap-3 justify-content-center justify-content-lg-start">
+          <a class="btn btn-success btn-lg" href="#contact">Become a member</a>
+          <a class="btn btn-outline-light btn-lg" href="#activities">Explore activities</a>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="row g-3 text-center">
+          @for (stat of stats; track stat.label) {
+            <div class="col-6">
+              <div class="card bg-dark bg-opacity-50 border-success border-opacity-50 h-100">
+                <div class="card-body">
+                  <p class="display-6 fw-bold text-success mb-1">{{ stat.value }}</p>
+                  <p class="mb-0 small text-uppercase">{{ stat.label }}</p>
+                </div>
+              </div>
+            </div>
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
