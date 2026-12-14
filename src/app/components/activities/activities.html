@@ -1,0 +1,29 @@
+<section class="py-5" id="activities">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold">Our activities</h2>
+      <p class="text-secondary mx-auto" style="max-width: 36rem">
+        Find the sport that fits you. Every activity is guided by certified coaches.
+      </p>
+    </div>
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+      @for (activity of activities; track activity.name) {
+        <div class="col">
+          <div class="card h-100 shadow-sm border-0">
+            <div class="card-header text-center fs-1 py-4 bg-{{ activity.color }}-subtle border-0">
+              {{ activity.icon }}
+            </div>
+            <div class="card-body">
+              <h3 class="card-title h5">{{ activity.name }}</h3>
+              <p class="card-text text-secondary">{{ activity.description }}</p>
+            </div>
+            <div class="card-footer bg-white border-0 pb-3">
+              <span class="badge text-bg-{{ activity.color }} me-2">{{ activity.level }}</span>
+              <span class="badge text-bg-light border">Ages {{ activity.ages }}</span>
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>
