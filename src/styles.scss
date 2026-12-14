@@ -4,3 +4,41 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: 4.5rem;
 }
+
+.section-intro {
+  max-width: 36rem;
+}
+
+.avatar {
+  width: 5rem;
+  height: 5rem;
+}
+
+.nav-link {
+  transition: color 0.2s ease;
+}
+
+.card {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--bs-box-shadow) !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .card {
+    transition: none;
+
+    &:hover {
+      transform: none;
+    }
+  }
+}
